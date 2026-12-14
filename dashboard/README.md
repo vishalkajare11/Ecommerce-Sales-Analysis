@@ -116,4 +116,4 @@ To open the dashboard you need Power BI Desktop (free, Windows only).
 
 ## About me
 
-[Vishal Maruti Kajare] | [LinkedIn] | [vishalkajare02@gmail.com]
+[Vishal Maruti Kajare] | [https://www.linkedin.com/in/vishal-kajare-30558141b?utm_source=share_via&utm_content=profile&utm_medium=member_android] | [vishalkajare02@gmail.com]
