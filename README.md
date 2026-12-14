@@ -93,7 +93,7 @@ Each customer is scored 1 to 4 on how recently they ordered (R), how often (F) a
 | Products and Customers | Profit by product with cumulative %, RFM segments, top 10 At Risk customers |
 
 ![Returns and discount](dashboard/page2_returns_discount.png)
-![Products and customers](dashboard/page3_products_customers.png)
+![Products and customers](dashboard/page3_prducts_customers.png)
 
 ## Limitations
 
